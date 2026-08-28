@@ -1,0 +1,8 @@
+event: message
+data: {"role":"assistant","content":"这是一个用于前端开发的本地流式响应示例。","thinking":false}
+
+event: message
+data: {"recommended_questions":["哪些情况需要及时就医？","如何准备一份清晰的症状描述？"]}
+
+event: end
+data: [DONE]

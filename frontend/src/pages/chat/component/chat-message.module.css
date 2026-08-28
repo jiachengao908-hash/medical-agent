@@ -1,0 +1,90 @@
+.chat-message {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.user-message--wrapper {
+  gap: 10px;
+}
+
+.chat-message-item {
+  word-break: break-all;
+  word-wrap: break-word;
+}
+.chat-message-item + .chat-message-item {
+  margin-top: 30px;
+}
+
+.chat-message-item--user {
+  background-color: #c8e6e7;
+  padding: 15px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.chat-message-medical-context {
+  margin-top: 8px;
+  padding: 12px 14px;
+  border: 1px solid #d9e6e8;
+  border-radius: 8px;
+  background: #f7fbfb;
+  color: #3f4a54;
+}
+
+.chat-message-medical-context__title {
+  margin-bottom: 8px;
+  color: #52606b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.chat-message-medical-context__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.chat-message-medical-context__item {
+  display: flex;
+  min-width: 0;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.chat-message-medical-context__item span {
+  flex-shrink: 0;
+  color: #6f798b;
+}
+
+.chat-message-medical-context__item strong {
+  min-width: 0;
+  color: #2f3a44;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+  .chat-message-medical-context__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.chat-status {
+  margin: 20px 0;
+  padding: 15px 20px;
+  border-radius: 12px;
+  background-color: #e8f0f8;
+}
+
+.chat-status__content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chat-status__progress {
+  color: #52606b;
+  font-size: 13px;
+}

@@ -1,0 +1,8 @@
+*.onnx binary
+*.model binary
+*.trie binary
+*.ico binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.svg text
